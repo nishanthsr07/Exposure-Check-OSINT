@@ -3,6 +3,7 @@
 import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { apiPost } from '../../lib/api';
+import ThemeToggle from '../../components/ThemeToggle';
 
 export default function LoginPage() {
   const router = useRouter();
@@ -25,6 +26,7 @@ export default function LoginPage() {
 
   return (
     <div className="login-body">
+      <ThemeToggle className="theme-toggle-fixed" />
       <div className="login-box">
         <div className="login-brand">
           <div className="login-logo">🛡️</div>

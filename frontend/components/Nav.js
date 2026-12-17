@@ -3,6 +3,7 @@
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { apiPost } from '../lib/api';
+import ThemeToggle from './ThemeToggle';
 
 const LINKS = [
   { href: '/', label: 'Check' },
@@ -33,6 +34,7 @@ export default function Nav() {
             </Link>
           ))}
           <button className="linklike" onClick={signOut}>Sign out</button>
+          <ThemeToggle />
         </div>
       </div>
     </nav>
